@@ -1,0 +1,32 @@
+/* range style */
+#slider-range {
+  width: 100%;
+  margin: 10px auto;
+  height: 8px;
+  border-radius: 0;
+}
+.ui-slider-range {
+  background-color: var(--primary); /* Change color of the range bar */
+}
+.ui-slider-track {
+  background-color: #FF5722; /* Change color of the track area */
+}
+.ui-slider-handle {
+  background-color: #2196F3; /* Change color of the handle */
+  border-color: #1976D2; /* Change border color of the handle */
+}
+.ui-state-default{
+    background: #FFFFFF !important;
+    border: 2px solid var(--primary) !important;
+    border-radius: 0 !important;
+}
+
+.range_value{
+    font-size: 14px;
+    color: #8d8d8d;
+}
+.range_value input{
+    font-size: 14px;
+    color: #8d8d8d;
+    border: none;
+}
